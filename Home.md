@@ -1,0 +1,1 @@
+**LifeTracker** is a web-based calorie tracking solution. This project gives you a possibility to track your meals and training session: how much calories you burnt and how much time you spent training. LifeTracker also analyzes your progress based on your photos and physical parameters during fitness period.

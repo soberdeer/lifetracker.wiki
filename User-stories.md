@@ -1,0 +1,1 @@
+Before project started, we collected the user stories that helped us to create proper requirements.

@@ -1,0 +1,1 @@
+You can read [the full document] (https://docs.google.com/document/d/1ph4A80G80BV7pVWG7zmzjswUubatRR7KUFsHdL3M9no/edit?usp=sharing) with entities by the link.

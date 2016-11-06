@@ -1,3 +1,3 @@
 Our team uses **Scrumban** as it is a lightweight process that helps to adopt Scrum in the team and at the same time allows the team to do the work with available capacity. The process is the hybrid of Scrum and Kanban and uses Kanban's to view, understand and improve our work continuously.
 
-We monitor activity by **Kanbanize** tool as it has suitable online cardboard that Scrumban needs. You can get an invitation by writing an email to *soberdeer*.
+We monitor activity by **Kanbanize** tool as it has suitable online cardboard that Scrumban needs. You can get an invitation by writing an email to `soberdeer`.
